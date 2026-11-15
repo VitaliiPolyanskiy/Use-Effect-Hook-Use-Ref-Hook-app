@@ -16,7 +16,7 @@ export function PersonHook(): JSX.Element {
     technologyRef.current = technology;
   });
 
-  // Инициализация из localStorage + сохранение при размонтировании
+  // Ініціалізація з localStorage + збереження при розмонтуванні
   useEffect(() => {
     const firstname = localStorage.getItem("name") ?? name;
     const lastname = localStorage.getItem("surname") ?? surname;
@@ -39,18 +39,18 @@ export function PersonHook(): JSX.Element {
       root.unmount();
       const elemDOM = document.getElementById("root");
       if(elemDOM)
-        elemDOM.innerHTML = "<h2>Компонент удалён</h2>";
+        elemDOM.innerHTML = "<h2>Компонент видалено</h2>";
   };
 
   return (
     <div className="card">
-      <h3>Имя: {name}</h3>
-      <h3>Фамилия: {surname}</h3>
-      <h3>Технология / Язык программирования: {technology}</h3>
+      <h3>Ім'я: {name}</h3>
+      <h3>Прізвище: {surname}</h3>
+      <h3>Технологія / Мова програмування: {technology}</h3>
 
       <div className="form">
         <label>
-          Имя:
+          Ім'я:
           <input
             type="text"
             value={name}
@@ -59,7 +59,7 @@ export function PersonHook(): JSX.Element {
         </label>
 
         <label>
-          Фамилия:
+          Прізвище:
           <input
             type="text"
             value={surname}
@@ -68,7 +68,7 @@ export function PersonHook(): JSX.Element {
         </label>
 
         <label>
-          Технология / Язык:
+          Технологія / Мова:
           <input
             type="text"
             value={technology}
@@ -78,7 +78,7 @@ export function PersonHook(): JSX.Element {
       </div>
 
       <button onClick={unmount}>
-        Сохранить данные и удалить компонент
+        Зберегти дані та видалити компонент
       </button>
     </div>
   );
