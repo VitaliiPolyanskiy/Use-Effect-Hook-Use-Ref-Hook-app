@@ -37,9 +37,7 @@ export function PersonHook(): JSX.Element {
 
   const unmount = (): void => {
       root.unmount();
-      const elemDOM = document.getElementById("root");
-      if(elemDOM)
-        elemDOM.innerHTML = "<h2>Компонент видалено</h2>";
+      console.log("Компонент видалено");
   };
 
   return (
